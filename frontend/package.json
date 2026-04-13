@@ -1,0 +1,23 @@
+{
+  "name": "glitch-clock-frontend",
+  "version": "1.0.0",
+  "description": "Frontend for Glitch Clock - Unified Web Service Management Platform",
+  "main": "index.js",
+  "scripts": {
+    "build": "webpack --mode=production",
+    "dev": "webpack --mode=development --watch",
+    "serve": "webpack serve --mode=development"
+  },
+  "devDependencies": {
+    "webpack": "^5.88.2",
+    "webpack-cli": "^5.1.4",
+    "webpack-dev-server": "^4.15.1",
+    "css-loader": "^6.8.1",
+    "style-loader": "^3.3.3",
+    "html-webpack-plugin": "^5.5.3"
+  },
+  "dependencies": {},
+  "keywords": ["glitch-clock", "frontend", "vanilla-js"],
+  "author": "QuickRed Tech",
+  "license": "Apache-2.0"
+}
